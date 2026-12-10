@@ -1,6 +1,6 @@
 package com.deliverylens.metrics.risk;
 
-import com.deliverylens.metrics.dto.SprintHealthResponse;
+import com.deliverylens.metrics.model.SprintHealth;
 
-public record RiskFinding (String ruleId, SprintHealthResponse level, String reason){
+public record RiskFinding (String ruleId, SprintHealth level, String reason){
 }
