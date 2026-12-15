@@ -21,7 +21,7 @@ export default function App() {
   };
 
   return (
-    <div style={{ padding: 24 }}>
+      <div style={{ display: 'flex', gap: '10px', alignItems: 'center' }}>
       <h1>DeliveryLens</h1>
 
       <input
